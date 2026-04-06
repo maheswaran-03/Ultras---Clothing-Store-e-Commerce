@@ -1,0 +1,207 @@
+/* Prevent header overlap */
+body{
+font-family:Arial, Helvetica, sans-serif;
+margin: 0;
+padding: 0;
+}
+
+/* navbar */
+/* dropdown */
+
+.navbar{
+  margin-top:53px;
+}
+.shop{
+  position: relative;
+}
+.dd{
+  display: none;
+  position: absolute;
+  background-color: rgb(228, 227, 227);
+  list-style: none;
+  width: 200px;
+  height: 150px;
+  z-index: 999;
+  border-radius: 20px;
+}
+.dd li a{
+  text-decoration: none;
+  text-align: center;
+  line-height: 40px;
+  left: 0;
+  top: 100%;
+  color: black;
+}
+.shop:hover .dd{
+  display: block;
+}
+
+/* HERO SECTION */
+
+.page1{
+  margin-top: 10vh;
+height:90vh;
+background:url("/images/fashion2a.png");
+background-size:cover;
+background-position:top;
+}
+
+/* PRODUCT CARD */
+
+.product-card{
+transition:0.3s;
+}
+
+.product-card:hover{
+transform:translateY(-8px);
+}
+
+/* CART PANEL */
+
+#cart-content{
+position:fixed;
+top:0;
+right:-100%;
+width:350px;
+height:100vh;
+background:white;
+overflow-y:auto;
+transition:0.4s;
+z-index:9999;
+}
+
+.cart-active{
+right:0 !important;
+}
+
+/* CART ITEM */
+
+.cart-box{
+border-bottom:1px solid #ddd;
+padding:10px 0;
+}
+
+.cart-img{
+width:60px;
+height:60px;
+object-fit:cover;
+}
+
+/* CART BUTTONS */
+
+.cart-quantity button{
+border:1px solid #ccc;
+background:white;
+width:25px;
+height:25px;
+}
+
+.cart-remove{
+cursor:pointer;
+color:red;
+}
+
+/* DENIM SECTION */
+
+.denim{
+background:url("images/model.jpg");
+background-size:cover;
+background-position:top;
+color:white;
+width: 90vw;
+height: 100vh;
+position: relative;
+}
+.denim-content{
+    /* margin-top: 10%; */
+    position: absolute;
+    right: 15%;
+}
+/* review */
+.review-section {
+      background-color: #f8f9fa;
+    }
+
+    .quote-box {
+      min-height: 280px;
+    }
+
+    .carousel-control-prev,
+    .carousel-control-next {
+      width: 45px;
+      height: 45px;
+      background-color: black;
+      border-radius: 50%;
+      top: 50%;
+      transform: translateY(-50%);
+      opacity: 1;
+    }
+
+    .carousel-control-prev {
+      left: -20px;
+    }
+
+    .carousel-control-next {
+      right: -20px;
+    }
+
+    @media (max-width: 768px) {
+      .carousel-control-prev,
+      .carousel-control-next {
+        top: auto;
+        bottom: -60px;
+        transform: none;
+      }
+
+      .carousel-control-prev {
+        left: 18%;
+      }
+
+      .carousel-control-next {
+        right: 18%;
+      }
+    }
+.journal img{
+  width: 400px;
+  height: 300px;
+
+}
+#product-container img{
+  height: 300px;
+  width: 300px;
+}
+.insta img{
+  height: 250px;
+}
+@media (max-width: 350px) {
+ #cart-content{
+position:fixed;
+top:0;
+right:-100%;
+width:150px;
+height:100vh;
+background:white;
+overflow-y:auto;
+transition:0.4s;
+z-index:9999;
+}
+.brand-sub{
+  display: none;
+}
+.navbar{
+  margin-top: 40px;
+}
+}
+@media (max-width: 994px) {
+  .navbar{
+    position: relative;
+  }
+#navbarNav{
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background-color: #ddd;
+  width: 100vw;
+
+}
+}

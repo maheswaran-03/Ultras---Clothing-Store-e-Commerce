@@ -1,0 +1,318 @@
+{
+  "featuredProducts": [
+    {
+      "id": 1,
+      "title": "Full Sleeve Cover Shirt",
+      "price": 40,
+      "image": "images/product-item1.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Volunteer Half Blue",
+      "price": 40,
+      "image": "images/product-item2.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Double Yellow Shirt",
+      "price": 40,
+      "image": "images/product-item3.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Grey Pant",
+      "price": 40,
+      "image": "images/product-item4.jpg"
+    }
+  ],
+
+  "bestProducts": [
+     {
+      "id": 1,
+      "title": "Half Sleeve T-shirt",
+      "price": 35,
+      "image": "images/selling-products1.jpg",
+      "category": "tshirt"
+    },
+    {
+      "id": 2,
+      "title": "Stylish Grey T-shirt",
+      "price": 35,
+      "image": "images/selling-products2.jpg",
+      "category": "tshirt"
+    },
+    {
+      "id": 3,
+      "title": "Silk White Shirt",
+      "price": 35,
+      "image": "images/selling-products3.jpg",
+      "category": "tshirt"
+    },
+    {
+      "id": 4,
+      "title": "Grunge Hoodie",
+      "price": 30,
+      "image": "images/selling-products4.jpg",
+      "category": "hoodie"
+    },
+    {
+      "id": 5,
+      "title": "Printed Hoodie",
+      "price": 30,
+      "image": "images/hoodie1.jpg",
+      "category": "hoodie"
+    },
+    {
+      "id": 6,
+      "title": "Oversize Hoodie",
+      "price": 30,
+      "image": "images/hoodie2.jpg",
+      "category": "hoodie"
+    },
+    {
+      "id": 7,
+      "title": "VOXATI Men Jacket",
+      "price": 30,
+      "image": "images/jacket1.jpg",
+      "category": "jacket"
+    },
+    {
+      "id": 8,
+      "title": "Leather Jacket",
+      "price": 30,
+      "image": "images/jacket2.jpg",
+      "category": "jacket"
+    },
+    {
+      "id": 9,
+      "title": "Nike Sneaker",
+      "price": 55,
+      "image": "images/selling-products13.jpg",
+      "category": "shoe"
+    },
+    {
+      "id": 10,
+      "title": "Running Shoe",
+      "price": 65,
+      "image": "images/selling-products14.jpg",
+      "category": "shoe"
+    },
+    {
+      "id": 11,
+      "title": "Tennis Shoe",
+      "price": 80,
+      "image": "images/selling-products15.jpg",
+      "category": "shoe"
+    },
+    {
+      "id": 12,
+      "title": "Nike Brand Shoe",
+      "price": 65,
+      "image": "images/selling-products16.jpg",
+      "category": "shoe"
+    },
+    {
+      "id": 13,
+      "title": "Bewakoof Official Tom & Jerry Merchandise",
+      "price": 40,
+      "image": "images/t-shirt1.jpg",
+      "category": "tshirt"
+    },
+    {
+      "id": 14,
+      "title": "LEOTUDE Men's Cottoblend Half Sleeve",
+      "price": 45,
+      "image": "images/t-shirt2.jpg",
+      "category": "tshirt"
+    },
+    {
+      "id": 15,
+      "title": "London Hills Men’s Loose Fit Vertical Striped",
+      "price": 50,
+      "image": "images/t-shirt3.jpg",
+      "category": "tshirt"
+    },
+    {
+      "id": 16,
+      "title": "Lymio Polo T Shirt for Men",
+      "price": 46,
+      "image": "images/t-shirt4.jpg",
+      "category": "tshirt"
+    },
+    {
+      "id": 17,
+      "title": "Full sleeve Jeans jacket",
+      "price": 55,
+      "image": "images/selling-products5.jpg",
+      "category": "jacket"
+    },
+    {
+      "id": 18,
+      "title": "Full sleeve jacket",
+      "price": 65,
+      "image": "images/selling-products6.jpg",
+      "category": "jacket"
+    },
+    {
+      "id": 19,
+      "title": "Long Sleeve T-shirt",
+      "price": 55,
+      "image": "images/selling-products7.jpg",
+      "category": "tshirt"
+    },
+    {
+      "id": 20,
+      "title": "Half Sleeve T-shirt",
+      "price": 56,
+      "image": "images/selling-products8.jpg",
+      "category": "tshirt"
+    },
+    {
+      "id": 21,
+      "title": "First Trendy & Stylish Man Shoe",
+      "price": 75,
+      "image": "images/shoe1.jpg",
+      "category": "shoe"
+    },
+    {
+      "id": 22,
+      "title": "Men's & Boys Multicolor Running",
+      "price": 35,
+      "image": "images/shoe2.jpg",
+      "category": "shoe"
+    },
+    {
+      "id": 23,
+      "title": "Cruiser Chunky Sneaker for Men",
+      "price": 55,
+      "image": "images/shoe3.jpg",
+      "category": "shoe"
+    },
+    {
+      "id": 24,
+      "title": "Cruiser Sneaker for Men",
+      "price": 75,
+      "image": "images/shoe4.jpg",
+      "category": "shoe"
+    },
+    {
+      "id": 25,
+      "title": "Amico Sports Running Shoes for Men",
+      "price": 75,
+      "image": "images/shoe5.jpg",
+      "category": "shoe"
+    },
+    {
+      "id": 26,
+      "title": "HOCKWOOD Stylish Lightweight Casual",
+      "price": 75,
+      "image": "images/shoe6.jpg",
+      "category": "shoe"
+    },
+    {
+      "id": 27,
+      "title": "ASIAN Casual Sneaker Shoes for Men",
+      "price": 75,
+      "image": "images/shoe7.jpg",
+      "category": "shoe"
+    },
+    {
+      "id": 28,
+      "title": "Centrino Sneaker for Men",
+      "price": 75,
+      "image": "images/shoe8.jpg",
+      "category": "shoe"
+    },
+    {
+      "id": 29,
+      "title": "Oversize Hoodie for Men",
+      "price": 75,
+      "image": "images/hoodie3.jpg",
+      "category": "hoodie"
+    },
+    {
+      "id": 30,
+      "title": "Women's Solid Zipper Hooded",
+      "price": 85,
+      "image": "images/hoodie4.jpg",
+      "category": "hoodie"
+    },
+    {
+      "id": 31,
+      "title": "Men Black Panther",
+      "price": 75,
+      "image": "images/hoodie5.jpg",
+      "category": "hoodie"
+    },
+    {
+      "id": 32,
+      "title": "X Disney Mickey Mouse Men's",
+      "price": 35,
+      "image": "images/hoodie6.jpg",
+      "category": "hoodie"
+    },
+    {
+      "id": 33,
+      "title": "Cargo for Men",
+      "price": 35,
+      "image": "images/pant1.jpg",
+      "category": "pant"
+    },
+    {
+      "id": 34,
+      "title": "Cotton Cargo Pants for Women",
+      "price": 45,
+      "image": "images/pant2.jpg",
+      "category": "pant"
+    },
+    {
+      "id": 35,
+      "title": "Women Women Loose Fit Trousers Pants",
+      "price": 75,
+      "image": "images/pant4.jpg",
+      "category": "pant"
+    },
+    {
+      "id": 36,
+      "title": "Women's Corduroy Mid Rise",
+      "price": 75,
+      "image": "images/pant3.jpg",
+      "category": "pant"
+    },
+    {
+      "id": 37,
+      "title": "Women's Formal Wear Pant",
+      "price": 75,
+      "image": "images/pant5.jpg",
+      "category": "pant"
+    }
+
+  ],
+
+  "flashProducts": [
+    {
+      "id": 1,
+      "title": "Nike Sneaker",
+      "price": 55,
+      "image": "images/flashsales1.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Running Shoe",
+      "price": 65,
+      "image": "images/flashsales2.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Tennis Shoe",
+      "price": 80,
+      "image": "images/flashsales3.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Nike Brand Shoe",
+      "price": 65,
+      "image": "images/flashsales4.jpg"
+    }
+  ]
+}

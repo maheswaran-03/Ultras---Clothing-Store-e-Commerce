@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Ultras-Clothing Store</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <header>
+    <section class="position-fixed w-100 top-0 z-3">
+
+<div class="d-flex justify-content-around align-items-center border-bottom bg-white pt-3">
+
+<div class="d-none d-md-block">
+<p class="fs-6">Let's talk! <span class="fw-bold">+57 444 11 00 35</span></p>
+</div>
+
+<div class="d-none d-md-block">
+<p class="fs-6">Free shipping on purchase value of $200</p>
+</div>
+
+<div class="d-flex gap-3 align-items-center">
+
+<i class="fa-regular fa-user fs-5"></i>
+
+<div class="position-relative">
+
+<button class="border-0 bg-transparent">
+<i class="fa-solid fa-cart-shopping fs-5 cart-icon"></i>
+</button>
+
+<span class="bg-danger text-white rounded-circle position-absolute top-0 start-100 translate-middle badge">
+0
+</span>
+
+</div>
+
+<i class="fa-regular fa-heart fs-5"></i>
+<i class="fa-solid fa-magnifying-glass fs-5"></i>
+
+</div>
+
+</div>
+
+
+<!-- CART -->
+
+<div id="cart-content" class="p-4 shadow">
+
+<h4 class="text-center mb-3">Your Cart</h4>
+
+<div id="cart-items"></div>
+
+<div class="d-flex justify-content-between  align-items-center mt-3 cart-flex">
+
+<button id="cart-remove" class="btn btn-outline-dark">Close</button>
+
+<div>
+Total : <span id="cart-total">$0</span>
+</div>
+
+<button class="btn btn-danger btn-buy">Buy Now</button>
+
+</div>
+
+</div>
+
+</section>
+<!-- NAVBAR -->
+<section>
+<nav class="navbar navbar-expand-lg ">
+  <div class="container-fluid  bg-light position-fixed z-1 navbar px-5">
+
+    <!-- Logo / Brand -->
+    <a class="navbar-brand" href="#">
+      <div class="brand-title fw-bold fs-3">ultras.</div>
+      <div class="brand-sub">Casual Wear Store</div>
+    </a>
+
+    <!-- Toggle button (mobile) -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Menu items -->
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav gap-3">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+        <li class="nav-item shop"><a class="nav-link" href="#">Shop</a>
+        <ul class="dd">
+          <li><a href="#Featured">Featured Products</a></li>
+          <li><a href="#Best">Best Products</a></li>
+          <li><a href="#FLASH">Flash Sale</a></li>
+        </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="#insta">Insta</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+  </div>
+</nav></section>
+<!-- HERO -->
+
+<section class="page1 position-relative text-white">
+
+<div class="position-absolute m-4 sm-m-5">
+
+<h1 class="display-1 fw-bold py-1 sm-py-4">Summer Collection</h1>
+
+<p class="w-100">
+Lorem ipsum dolor sit amet consectetur adipisicing elit. <br> Lorem ipsum dolor sit amet consectetur adipisicing elit. <br> Dolorem corrupti enim iure illo porro quae.
+</p>
+
+<button class="btn btn-light rounded-pill my-4">
+SHOP NOW <i class="fa-solid fa-arrow-right"></i>
+</button>
+
+</div>
+
+</section>
+
+</header>
+<section class="container-fluid my-5" id="Featured">
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+
+<h1>Featured Products</h1>
+<p class="fw-bold">View All →</p>
+
+</div>
+
+<div class="row g-4" id="featured-products">
+
+</div>
+
+</section>
+<section class="my-5 ">
+  <h1 class="display-4 fw-bold m-5">Get 25% off Discount Coupons</h1>
+  <p class="fs-5 mx-5 opacity-25">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolorum, rerum voluptas! Quis adipisci <br> quas expedita illo hic eos eius ab.</p>
+ <div class="m-5  d-flex flex-column flex-sm-row">
+  <input class=" p-3 fs-6 opacity-25 " type="email" placeholder="Enter your email address here"><button class="p-3 fw-bold fs-6  bg-dark text-white">SUBSCRIBE NOW</button> </div>
+</section>
+
+<section class="bg-light py-5" id="Best">
+
+<div class="container-fluid">
+
+<h2 class="fw-bold mb-4">Best Selling Products</h2>
+<div class="overflow-auto">
+  <ul class="d-flex flex-nowrap gap-5">
+    <li class="list-unstyled"><a class="text-decoration-none fs-5 text-secondary" href="#" onclick="filterProducts('all')">All</a></li>
+    <li class="list-unstyled"><a class="text-decoration-none fs-5 text-secondary" href="#" onclick="filterProducts('shoe')">Shoes</a></li>
+    <li class="list-unstyled"><a class="text-decoration-none fs-5 text-secondary" href="#" onclick="filterProducts('tshirt')">Tshirt</a></li>
+    <li class="list-unstyled"><a class="text-decoration-none fs-5 text-secondary" href="#" onclick="filterProducts('pant')">Pants</a></li>
+    <li class="list-unstyled"><a class="text-decoration-none fs-5 text-secondary" href="#" onclick="filterProducts('hoodie')">Hoodie</a></li>
+    <li class="list-unstyled"><a class="text-decoration-none fs-5 text-secondary" href="#" onclick="filterProducts('jacket')">Jackets</a></li>
+  </ul>
+  </div>
+
+<div class="row g-4" id="product-container"></div>
+  
+  <div id="pagination" class="text-center mt-5 "></div>
+</div>
+<!-- review -->
+<section class="review-section py-5">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 col-md-10 col-12">
+
+          <div id="testimonialCarousel" class="carousel slide position-relative" data-bs-ride="carousel">
+
+            <!-- Indicators -->
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active"></button>
+              <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1"></button>
+              <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2"></button>
+            </div>
+
+            <div class="carousel-inner">
+
+              <!-- Slide 1 -->
+              <div class="carousel-item active">
+                <div class="quote-box bg-white shadow rounded-4 p-4 p-md-5 text-center d-flex flex-column justify-content-center">
+                  <div class="display-3 fw-bold mb-3">“</div>
+                  <p class="text-secondary fs-6 fs-md-5 lh-lg mb-4">
+                    Dignissim massa diam elementum habitant fames. Id nullam pellentesque
+                    nisi, eget cursus dictumst pharetra sit. Pulvinar laoreet id porttitor
+                    egestas dui urna.
+                  </p>
+                  <h6 class="fw-bold mb-0">By Maggie Rio</h6>
+                </div>
+              </div>
+
+              <!-- Slide 2 -->
+              <div class="carousel-item">
+                <div class="quote-box bg-white shadow rounded-4 p-4 p-md-5 text-center d-flex flex-column justify-content-center">
+                  <div class="display-3 fw-bold mb-3">“</div>
+                  <p class="text-secondary fs-6 fs-md-5 lh-lg mb-4">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Quasi vitae molestiae adipisci dolorum suscipit.
+                  </p>
+                  <h6 class="fw-bold mb-0">By John Doe</h6>
+                </div>
+              </div>
+
+              <!-- Slide 3 -->
+              <div class="carousel-item">
+                <div class="quote-box bg-white shadow rounded-4 p-4 p-md-5 text-center d-flex flex-column justify-content-center">
+                  <div class="display-3 fw-bold mb-3">“</div>
+                  <p class="text-secondary fs-6 fs-md-5 lh-lg mb-4">
+                    Consectetur adipisicing elit. Ipsam, ullam. Voluptatibus
+                    dignissimos minima deserunt aspernatur.
+                  </p>
+                  <h6 class="fw-bold mb-0">By Sarah Lee</h6>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+              <span class="carousel-control-next-icon"></span>
+            </button>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- FLASH SALE -->
+
+<section class="container-fluid my-5" id="FLASH">
+
+<h2 class="fw-bold mb-4">Flash Sale</h2>
+
+<div class="row g-4" id="flash-products"></div>
+
+</section>
+
+
+<!-- DENIM SECTION -->
+
+<section class="denim  py-5 container">
+<div class="denim-content ">
+<p class="text-uppercase text-muted">Denim Collection</p>
+
+<h1 class="display-4 fw-bold text-dark">
+The Casual <br> Selection
+</h1>
+
+<p class="text-muted text-wrap ">
+Vel non viverra ligula odio ornare turpis mauris. <br>Odio aliquam, tincidunt ut vitae elit risus. Tempor egestas <br>condimentum et ac rutrum dui, odio.
+</p>
+
+<button class="btn btn-dark rounded-pill my-5 ">
+Shop Collection
+</button>
+</div>
+</section>
+<section>
+    <div class="text-center container my-5">
+        <h1 class="display-3 fw-bold py-5">Quote of the day</h1>
+        <p class="fs-2 py-5 opacity-50">"It's true, I don't like the whole cutoff- <br> shorts-and-T-shirt look, but I think you can <br>look fantastic in casual clothes."</p>
+        <p class="fs-3 py-5 opacity-50">- Dr. Seuss</p>
+    </div>
+    <hr>
+</section>
+<section>
+    <div class="m-5 journal">
+        <h1 class="fw-bold p-3 pt-5">Our Journal</h1>
+        <div class="row  ">
+    <div class="col-12 col-md-6 col-xl-4 ">
+      <img src="images/Journal.jpg" alt=""  class=" img-fluid">
+      <div class="d-flex justify-content-around align-items-center pt-3">
+        <div>
+          <p class=" fs-4 lh-1 opacity-50"><span class=" display-5 text-primary ">22 <br></span>Aug- <br>2026</p>
+        </div>
+        <div>
+          <p class="fw-bold fs-4 ">Top 10 Casual Look Ideas <br>To Dress Up Your Kids <br><span class="fs-5 opacity-50">Fashion</span></p>
+        </div>
+      </div>
+      </div>
+    
+    <div class="col-12 col-md-6 col-xl-4 ">
+      <img src="images//Journal2.jpg" alt="" class=" img-fluid">
+      <div class=" d-flex justify-content-around pt-3">
+        <div>
+          <p class=" fs-4 lh-1 opacity-50"><span class=" display-5 text-primary ">25 <br></span>Aug- <br>2026</p>
+        </div>
+        <div>
+          <p class="fw-bold fs-4 ">Latest Trends Of Wearing <br>Street Wears Supremely <br><span class="fs-5 opacity-50">Trending</span></p>
+        </div>
+      </div>
+      </div>
+    
+    <div class="col-12 col-md-6 col-xl-4">
+      <img src="images//Journal3.jpg" alt="" class=" img-fluid">
+      <div class="d-flex justify-content-around pt-3">
+        <div>
+          <p class=" fs-4 lh-1 opacity-50"><span class=" display-5 text-primary ">22 <br></span>Aug- <br>2026</p>
+        </div>
+        <div>
+          <p class="fw-bold fs-4 ">Types Of Comfortable Clothes Ideas For Women <br><span class="fs-5 opacity-50">Inspiration</span></p>
+        </div>
+      </div>
+      </div>
+      </div>
+  </div>
+    </div>
+</section>
+<section>
+  <div class="m-5 insta " id="insta">
+    <h1 class="fw-bold py-5">Follow Our Insatgram</h1>
+    <p class="fs-5">Our official lnstagram account <span class="text-primary opacity-75">@ultras</span> or <span class="text-primary opacity-75">@ultras_clothing</span></p>
+    <div class="row py-5 g-5">
+      <div class="col-6 col-md-4 col-lg-2 image">
+        <img src="images/profile1.jpg" alt="" class="img-fluid">
+      </div>
+      <div class="col-6 col-md-4 col-lg-2">
+        <img src="images/profile2.jpg" alt="" class="img-fluid">
+      </div>
+      <div class="col-6 col-md-4 col-lg-2">
+        <img src="images/profile3.jpg" alt="" class="img-fluid">
+      </div>
+      <div class="col-6 col-md-4 col-lg-2">
+        <img src="images/profile4.jpg" alt="" class="img-fluid">
+      </div>
+      <div class="col-6 col-md-4 col-lg-2">
+        <img src="images/profile5.jpg" alt="" class="img-fluid">
+      </div>
+      <div class="col-6 col-md-4 col-lg-2">
+        <img src="images/profile6.jpg" alt="" class="img-fluid">
+      </div>
+    </div>
+  </div>
+</section>
+<hr>
+<section>
+  <div class="m-5 row">
+    <div class="col col-md-6 col-lg-3">
+      <p class="fw-bold fs-4"><span class="text-primary"><i class="fa-solid fa-truck-moving"></i></span>  Free shipping <span class="fs-6 fw-light"> Over $200</span></p>
+    </div>
+    <div class="col col-md-6 col-lg-3">
+      <p class="fw-bold fs-4"><span class="text-primary"><i class="fa-solid fa-arrow-right-from-bracket"></i></span>  Money back <span class="fs-6 fw-light"> Return within 7 days</span></p>
+    </div>
+    <div class="col col-md-6 col-lg-3">
+      <p class="fw-bold fs-4"><span class="text-primary"><i class="fa-solid fa-tags"></i></span>  Buy 4 get 5th <span class="fs-6 fw-light"> 50% off</span></p>
+    </div>
+    <div class="col col-md-6 col-lg-3">
+      <p class="fw-bold fs-4"><span class="text-primary"><i class="fa-regular fa-circle-question"></i></span>  Any questions? <span class="fs-6 fw-light"> experts are ready</span></p>
+    </div>
+  </div>
+  <hr>
+</section>
+<section>
+  <div class="row container-fluid px-5" id="contact">
+    <div class="col col-md-6 col-lg-3">
+      <h1>Ultras</h1>
+      <p>About us</p>
+      <p>Conditions</p>
+      <p>Our Journals</p>
+      <p>Careers</p>
+      <p>Affiliate Programme</p>
+      <p>Ultras Press</p>
+    </div>
+    <div  class="col col-md-6 col-lg-3">
+      <h1>Customer Service</h1>
+      <p>FAQ</p>
+      <p>Contact</p>
+      <p>Privacy Policy</p>
+      <p>Returns & Refunds</p>
+      <p>Cookie Guidelines</p>
+      <p>Delivery Information</p>
+    </div>
+    <div class="col col-md-6 col-lg-3">
+      <h1>Contact Us</h1>
+      <p>Do you have any questions or suggestions?</p>
+      <p>ourservices@ultras.com</p>
+      <p>Do you need assistance? Give us a call.</p>
+      <p>+57 444 11 00 35</p>
+    </div>
+    <div class="col col-md-6 col-lg-3">
+      <h1>Forever 2018</h1>
+      <p>Cras mattis sit ornare in metus eu amet adipiscing enim. Ullamcorper in orci, ultrices integer eget arcu. Consectetur leo dignissim lacus, lacus sagittis dictumst.</p>
+      <div>
+        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-brands fa-x-twitter"></i>
+        <i class="fa-brands fa-youtube"></i>
+      </div>
+    </div>
+  </div>
+</section>
+</body>
+<script src="script.js"></script>
+
+</html>
