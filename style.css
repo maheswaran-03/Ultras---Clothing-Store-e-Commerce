@@ -41,7 +41,7 @@ padding: 0;
 .page1{
   margin-top: 10vh;
 height:90vh;
-background:url("/images/fashion2a.png");
+background:url("./images/fashion2a.png");
 background-size:cover;
 background-position:top;
 }
